@@ -1,0 +1,103 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+html {
+  height: 100vh;
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  background-color: rgb(116, 115, 115);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 30rem;
+  border: 3px solid white;
+  box-shadow: 0 0 25px white;
+  padding: 1rem;
+  border-radius: 10px;
+  background-color: darkgray;
+}
+
+h1 {
+  margin: 0.5rem 0 1rem 0;
+  text-align: center;
+  background-color:antiquewhite;
+  height: 3rem;
+}
+
+.innerContainer {
+  width: 100%;
+  text-align: center;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.innerContainer > input {
+  height: 1.5rem;
+  padding: 0.5rem;
+  width: 74%;
+  margin-right: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid black;
+  font-size: large;
+}
+
+.innerContainer > button {
+  height: 2.5rem;
+  padding: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+#list {
+  margin-left: 1rem;
+}
+
+#list li {
+  font-size: x-large;
+  display: inline-block;
+  width: 10rem;
+  margin-bottom: 0.5rem;
+}
+
+#list button {
+  font-size: smaller;
+  padding: 0.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#count {
+  text-align: center;
+  margin: 1rem 0 0.5rem 0;
+  padding: 0.5rem;
+  font-size: x-large;
+}
+
+#clearBtn {
+  height: 1.5rem;
+  width: 5rem;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: antiquewhite;
+  transform: scale(1.08);
+  transition: all 0.2s ease-in-out;
+}
+
+input:hover {
+  background-color: antiquewhite;
+  box-shadow: 0 0 5px white;
+  border: none;
+}
